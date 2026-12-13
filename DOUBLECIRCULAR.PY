@@ -9,6 +9,7 @@ class Node:
 class DCLinkedList:
     
     def __init__(self):
+        
         self.head = None   
         
     def append(self, new_node):
